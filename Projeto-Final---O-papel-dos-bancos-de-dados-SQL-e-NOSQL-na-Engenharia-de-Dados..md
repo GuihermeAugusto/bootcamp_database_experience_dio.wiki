@@ -59,7 +59,7 @@ O Neo4j é um banco que utiliza grafos.</p>
 Um exemplo é o banco de dados Riak.</p>
 
 
-<h3 align=center>QUAL O MELHOR BANCO DE DADOS PARA O MEU NEGÓCIO?</h3>
+<h3 align=center>QUAL O MELHOR BANCO DE DADOS?</h3>
 
  
 <p>As Bases de Dados Relacionais (SQL) são uma boa escolha para qualquer negócio que vai se beneficiar de sua estrutura e esquema pré-definidos. 
